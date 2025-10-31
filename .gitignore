@@ -1,0 +1,57 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime / environment
+.env
+.env.*.local
+
+# Build / output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Caches
+.cache/
+.eslintcache
+.next/
+.parcel-cache/
+
+# Serverless / bundlers / package artifacts
+.serverless/
+.webpack/
+*.tgz
+
+# Process files
+pids/
+*.pid
+*.pid.lock
+*.seed
+pm2.log
+*.dump
+
+# IDEs / editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
